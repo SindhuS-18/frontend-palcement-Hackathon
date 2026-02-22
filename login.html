@@ -1,0 +1,45 @@
+<html>
+<head>
+    <title>Login - Electronics Alliance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">ELECTRONICS<span> ALLIANCE</span></div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="login.html" class="login-link">Login</a>
+            </div>
+            <div class="cart-icon-container" id="cart-icon" style="visibility: hidden;">
+                <span id="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+    <main class="login-page">
+        <div class="login-container">
+            <h2>Welcome Back</h2>
+            <p>Please enter your details to login</p>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="login-btn">Sign In</button>
+            </form>
+            <a href="index.html" class="back-home"><-Back to Shopping</a>
+        </div>
+    </main>
+    <script>
+        document.getElementById('login-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Login successfully..!');
+            window.location.href = 'index.html';
+        });
+    </script>
+</body>
+</html>
